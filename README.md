@@ -6,7 +6,7 @@
 
 **I build software that does more than answer questions — it remembers context, follows workflows, and helps people get things done.**
 
-[Explore my projects](#featured-projects) · [Let's talk on Telegram](https://t.me/kirill_AI_developer)
+[Explore my projects](#featured-projects) · [Telegram](https://t.me/kirill_AI_developer) · [LinkedIn](https://www.linkedin.com/in/kirill-talashko-53744833b/)
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
